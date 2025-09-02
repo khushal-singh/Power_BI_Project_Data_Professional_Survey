@@ -42,6 +42,6 @@ Survey datasets and supporting files are available on Alex The Analyst’s GitHu
 ## 📸 Final Dashboard Screenshot  
 Below is the snapshot of the final dashboard created in Power BI:  
 
-![Dashboard Screenshot]([Snapshot%20of%20the%20Dashboard.png](https://github.com/khushal-singh/Power_BI_Project_Data_Professional_Survey/blob/main/Snapshot%20of%20the%20Dashboard.png))  
+![Dashboard Screenshot]([https://github.com/khushal-singh/Power_BI_Project_Data_Professional_Survey/blob/main/Snapshot%20of%20the%20Dashboard.png))  
 
 This project demonstrates **end-to-end data analysis in Power BI**—from cleaning raw survey data to building a professional, interactive dashboard for insights.  
